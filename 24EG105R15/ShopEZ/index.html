@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEZ - Your One-Stop Online Shopping Destination</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+        .feature-card {
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-shopping-cart text-blue-600 text-2xl"></i>
+                <span class="text-2xl font-bold text-blue-600">ShopEZ</span>
+            </div>
+            <div class="hidden md:flex gap-6">
+                <a href="#" class="hover:text-blue-600 transition">Home</a>
+                <a href="#products" class="hover:text-blue-600 transition">Products</a>
+                <a href="#" class="relative hover:text-blue-600 transition">
+                    <i class="fas fa-shopping-cart text-lg"></i>
+                    <span class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs font-bold">0</span>
+                </a>
+                <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+            <div>
+                <h1 class="text-5xl font-bold mb-4">Welcome to <span class="text-yellow-300">ShopEZ</span></h1>
+                <p class="text-xl mb-8 opacity-90">Your one-stop destination for effortless online shopping. Explore thousands of products from top brands with seamless checkout experience.</p>
+                <button class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold px-8 py-4 rounded-lg transition flex items-center gap-2">
+                    Start Shopping <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="bg-white/10 backdrop-blur h-96 rounded-lg flex items-center justify-center text-center">
+                <div class="text-3xl font-bold text-yellow-300">
+                    <i class="fas fa-store text-6xl mb-4"></i>
+                    <p>Shop Your Favorites</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="bg-white py-16">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+            <div class="feature-card flex flex-col items-center text-center p-6 bg-gray-50 rounded-lg">
+                <i class="fas fa-truck text-blue-600 text-4xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Free Shipping</h3>
+                <p class="text-gray-600">On orders over $50</p>
+            </div>
+            <div class="feature-card flex flex-col items-center text-center p-6 bg-gray-50 rounded-lg">
+                <i class="fas fa-shield-alt text-blue-600 text-4xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Secure Checkout</h3>
+                <p class="text-gray-600">100% secure transactions</p>
+            </div>
+            <div class="feature-card flex flex-col items-center text-center p-6 bg-gray-50 rounded-lg">
+                <i class="fas fa-undo text-blue-600 text-4xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Easy Returns</h3>
+                <p class="text-gray-600">30-day return policy</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section id="products" class="max-w-6xl mx-auto px-4 py-16">
+        <div class="flex justify-between items-center mb-12">
+            <div>
+                <h2 class="text-4xl font-bold text-gray-900">Trending Now</h2>
+                <p class="text-gray-600 mt-2">Check out our most popular products</p>
+            </div>
+            <a href="#" class="text-blue-600 hover:underline font-semibold">View All →</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Product Card 1 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="relative h-48 bg-gradient-to-br from-blue-300 to-purple-300 flex items-center justify-center">
+                    <i class="fas fa-laptop text-6xl text-white opacity-50"></i>
+                    <div class="absolute top-2 right-2 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">-20%</div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg truncate">Premium Wireless Headphones</h3>
+                    <p class="text-gray-600 text-sm mt-2 line-clamp-2">High-quality audio with noise cancellation</p>
+                    <div class="flex items-center gap-2 mt-3">
+                        <span class="text-yellow-400"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span>
+                        <span class="text-sm text-gray-600">(234)</span>
+                    </div>
+                    <div class="flex items-center justify-between mt-4">
+                        <div>
+                            <span class="text-2xl font-bold text-blue-600">$79.99</span>
+                            <span class="text-gray-500 line-through text-sm ml-2">$99.99</span>
+                        </div>
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white p-2 rounded-lg transition">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">245 in stock</p>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="relative h-48 bg-gradient-to-br from-pink-300 to-red-300 flex items-center justify-center">
+                    <i class="fas fa-camera text-6xl text-white opacity-50"></i>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg truncate">Digital Camera 4K</h3>
+                    <p class="text-gray-600 text-sm mt-2 line-clamp-2">Professional 4K recording capability</p>
+                    <div class="flex items-center gap-2 mt-3">
+                        <span class="text-yellow-400"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                        <span class="text-sm text-gray-600">(189)</span>
+                    </div>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-2xl font-bold text-blue-600">$599.99</span>
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white p-2 rounded-lg transition">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">52 in stock</p>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="relative h-48 bg-gradient-to-br from-green-300 to-teal-300 flex items-center justify-center">
+                    <i class="fas fa-smartphone text-6xl text-white opacity-50"></i>
+                    <div class="absolute top-2 right-2 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">-15%</div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg truncate">Smart Phone Pro Max</h3>
+                    <p class="text-gray-600 text-sm mt-2 line-clamp-2">Latest tech with amazing display</p>
+                    <div class="flex items-center gap-2 mt-3">
+                        <span class="text-yellow-400"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                        <span class="text-sm text-gray-600">(512)</span>
+                    </div>
+                    <div class="flex items-center justify-between mt-4">
+                        <div>
+                            <span class="text-2xl font-bold text-blue-600">$849.99</span>
+                            <span class="text-gray-500 line-through text-sm ml-2">$999.99</span>
+                        </div>
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white p-2 rounded-lg transition">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">128 in stock</p>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="relative h-48 bg-gradient-to-br from-orange-300 to-yellow-300 flex items-center justify-center">
+                    <i class="fas fa-watch text-6xl text-white opacity-50"></i>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg truncate">Smart Watch Ultra</h3>
+                    <p class="text-gray-600 text-sm mt-2 line-clamp-2">Health tracking and notifications</p>
+                    <div class="flex items-center gap-2 mt-3">
+                        <span class="text-yellow-400"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                        <span class="text-sm text-gray-600">(356)</span>
+                    </div>
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="text-2xl font-bold text-blue-600">$299.99</span>
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white p-2 rounded-lg transition">
+                            <i class="fas fa-shopping-cart"></i>
+                        </button>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">340 in stock</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="bg-white py-16">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center mb-12">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900">New Arrivals</h2>
+                    <p class="text-gray-600 mt-2">Latest products added to our catalog</p>
+                </div>
+                <a href="#" class="text-blue-600 hover:underline font-semibold">View All →</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Similar product cards but new items -->
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-indigo-300 to-purple-300 flex items-center justify-center">
+                        <i class="fas fa-gamepad text-6xl text-white opacity-50"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg">Gaming Console</h3>
+                        <p class="text-gray-600 text-sm mt-2">Next-gen gaming experience</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-2xl font-bold text-blue-600">$499.99</span>
+                            <button class="bg-blue-600 text-white p-2 rounded-lg"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-cyan-300 to-blue-300 flex items-center justify-center">
+                        <i class="fas fa-headphones text-6xl text-white opacity-50"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg">Studio Headphones</h3>
+                        <p class="text-gray-600 text-sm mt-2">Professional audio quality</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-2xl font-bold text-blue-600">$199.99</span>
+                            <button class="bg-blue-600 text-white p-2 rounded-lg"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-rose-300 to-pink-300 flex items-center justify-center">
+                        <i class="fas fa-keyboard text-6xl text-white opacity-50"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg">Mechanical Keyboard</h3>
+                        <p class="text-gray-600 text-sm mt-2">RGB backlit typing</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-2xl font-bold text-blue-600">$149.99</span>
+                            <button class="bg-blue-600 text-white p-2 rounded-lg"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-amber-300 to-orange-300 flex items-center justify-center">
+                        <i class="fas fa-mouse text-6xl text-white opacity-50"></i>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg">Gaming Mouse</h3>
+                        <p class="text-gray-600 text-sm mt-2">High precision tracking</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-2xl font-bold text-blue-600">$79.99</span>
+                            <button class="bg-blue-600 text-white p-2 rounded-lg"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-16">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-4">Ready to Start Shopping?</h2>
+            <p class="text-lg mb-8 opacity-90">Join ShopEZ today and enjoy seamless shopping with exclusive deals</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold px-8 py-3 rounded-lg transition">
+                    Sign Up Now
+                </button>
+                <button class="border-2 border-white hover:bg-white/10 text-white font-bold px-8 py-3 rounded-lg transition">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-lg font-bold mb-4">About ShopEZ</h3>
+                    <p class="text-gray-400">Your one-stop destination for effortless online shopping with a comprehensive product catalog.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="hover:text-white transition">Products</a></li>
+                        <li><a href="#" class="hover:text-white transition">Cart</a></li>
+                        <li><a href="#" class="hover:text-white transition">My Orders</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Customer Service</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition">Shipping Info</a></li>
+                        <li><a href="#" class="hover:text-white transition">Returns</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Follow Us</h3>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition text-xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-xl"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-xl"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-gray-700 my-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
+                <p>&copy; 2026 ShopEZ. All rights reserved.</p>
+                <div class="flex gap-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
